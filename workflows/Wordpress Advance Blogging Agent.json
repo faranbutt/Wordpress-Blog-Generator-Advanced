@@ -108,7 +108,7 @@
             },
             {
               "name": "Authorization",
-              "value": "Bearer jina_00682883b9694eb18a189aa3eeee5373SN8qzaHuXWN5i7uq3zagXgqWfP0q"
+              "value": "Bearer "
             }
           ]
         },
@@ -141,7 +141,7 @@
             },
             {
               "name": "Authorization",
-              "value": "Bearer jina_00682883b9694eb18a189aa3eeee5373SN8qzaHuXWN5i7uq3zagXgqWfP0q"
+              "value": "Bearer jina_"
             }
           ]
         },
